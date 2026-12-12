@@ -18,7 +18,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CompareNETObjects" Version="4.84.*" />
+    <PackageReference Include="CompareNETObjects" Version="4.85.*" />
     <PackageReference Include="Spiffy.Monitoring" Version="6.4.*" />
   </ItemGroup>
 
